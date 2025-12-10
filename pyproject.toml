@@ -10,6 +10,7 @@ dependencies = [
     "dotenv>=0.9.9",
     "fastapi>=0.122.0",
     "pydantic-settings>=2.12.0",
+    "redis>=7.1.0",
     "ruff>=0.14.6",
     "sqlalchemy>=2.0.44",
     "uvicorn>=0.38.0",
