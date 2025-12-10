@@ -43,3 +43,6 @@ coverage.xml
 .vscode
 *.swp
 *.swo
+
+# Additional
+uv.lock
