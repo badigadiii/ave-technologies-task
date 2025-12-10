@@ -10,7 +10,8 @@ router = APIRouter()
 
 @router.get("/{phone}", response_model=ContactResponse)
 async def get_contact(
-    phone: str, contacts_service: Annotated[ContactsService, Depends(get_contacts_service)]
+    phone: str,
+    contacts_service: Annotated[ContactsService, Depends(get_contacts_service)],
 ):
     return await contacts_service.get_contact(phone)
 
